@@ -32,7 +32,7 @@ run-name: "${{ inputs.platforms }} · ${{ inputs.version_name || 'pubspec' }}+${
 permissions: {}
 
 concurrency:
-  group: build-${{ inputs.commit_sha }}
+  group: build-${{ inputs.platforms }}-${{ inputs.commit_sha }}
   cancel-in-progress: false
 
 env:
