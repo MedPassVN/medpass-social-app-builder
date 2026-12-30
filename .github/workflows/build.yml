@@ -138,7 +138,7 @@ jobs:
     name: iOS
     needs: validate
     if: inputs.platforms == 'both' || inputs.platforms == 'ios'
-    runs-on: macos-latest
+    runs-on: macos-26
     environment: release
     timeout-minutes: 90
     steps:
